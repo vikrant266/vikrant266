@@ -1,5 +1,39 @@
 <h1 align="center">Hi 👋, I'm Vikrant Mahajan</h1>
-<h3 align="center">A Data Analyst focused on turning raw data into business insights using Power BI, SQL, Excel, and Python.</h3>
+<h3 align="center">I'm an IT professional at Tata Consultancy Services, passionate about data analytics, business intelligence and solving real-world business problems through data.
+
+Technical Skills
+
+SQL
+
+Microsoft Excel
+
+Power BI
+
+Python
+
+Data Analysis
+
+Business Intelligence
+
+Machine Learning Fundamentals
+
+Certifications
+
+Microsoft Power BI Data Analyst Associate (PL-300)
+
+Microsoft Azure Data Fundamentals (DP-900)
+
+Microsoft Azure Fundamentals (AZ-900)
+
+Currently Working On
+
+Improving SQL and data analysis skills
+
+Building interactive Power BI dashboards
+
+Developing business-focused analytics projects
+
+Learning Git, GitHub and professional project documentation</h3>
 
 - 👨‍💻 All of my projects are available at [https://github.com/vikrant266](https://github.com/vikrant266)
 
