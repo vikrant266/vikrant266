@@ -1,47 +1,140 @@
+
 <h1 align="center">Hi 👋, I'm Vikrant Mahajan</h1>
-<h3 align="center">I'm an IT professional at Tata Consultancy Services, passionate about data analytics, business intelligence and solving real-world business problems through data.
 
-Technical Skills
+<h3 align="center">
+Data Analyst | Tata Consultancy Services (TCS) | Aspiring Business Analyst
+</h3>
 
-SQL
+<p align="center">
+Turning Data into Insights | Solving Business Problems | Continuous Learning
+</p>
 
-Microsoft Excel
+---
 
-Power BI
+## 👨‍💼 Professional Summary
 
-Python
+IT professional with nearly 2 years of experience at Tata Consultancy Services (TCS), with a background in enterprise technology, data analysis, operational performance monitoring and analytical problem-solving.
 
-Data Analysis
+Passionate about transforming raw data into meaningful insights, identifying business trends, improving processes and supporting data-driven decision-making.
 
-Business Intelligence
+Currently strengthening my expertise in Data Analytics, Business Intelligence and Business Analysis to bridge the gap between technology, data and business requirements.
 
-Machine Learning Fundamentals
+## 💼 Professional Experience
 
-Certifications
+### Tata Consultancy Services (TCS)
 
-Microsoft Power BI Data Analyst Associate (PL-300)
+**Programmer** | January 2026 – Present
 
-Microsoft Azure Data Fundamentals (DP-900)
+- Analyse operational datasets to identify trends, patterns and performance variations.
+- Monitor and evaluate key performance indicators (KPIs).
+- Prepare and interpret analytical reports to support data-driven decisions.
+- Investigate performance gaps and identify opportunities for improvement.
+- Collaborate with cross-functional teams to understand requirements and support analytical initiatives.
+- Work with enterprise platforms including ServiceNow, Dynatrace, Nimsoft and UC4.
 
-Microsoft Azure Fundamentals (AZ-900)
+**Graduate Trainee – TCS Ignite Programme** | January 2025 – December 2025
 
-Currently Working On
+- Developed foundational knowledge of Data Analytics and Data Engineering.
+- Learned Python programming, SQL and database fundamentals.
+- Explored Machine Learning concepts, algorithms and model evaluation.
+- Studied data preprocessing, data transformation and ETL fundamentals.
+- Completed technical learning activities and practical assignments.
 
-Improving SQL and data analysis skills
+## 🛠️ Technical Skills
 
-Building interactive Power BI dashboards
+**Data Analytics**
+- SQL
+- Microsoft Excel
+- Python
+- Data Cleaning and Transformation
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
 
-Developing business-focused analytics projects
+**Business Intelligence & Visualization**
+- Microsoft Power BI
+- Dashboard Development
+- Data Visualization
+- DAX Fundamentals
+- KPI Analysis and Reporting
 
-Learning Git, GitHub and professional project documentation</h3>
+**Business Analysis**
+- Business Problem Solving
+- Requirements Analysis
+- Business Process Analysis
+- Root Cause Analysis
+- Performance Analysis
+- Stakeholder Collaboration
 
-- 👨‍💻 All of my projects are available at [https://github.com/vikrant266](https://github.com/vikrant266)
+**Data Engineering & Technology**
+- ETL Fundamentals
+- Database Fundamentals
+- Data Processing
+- Machine Learning Fundamentals
+- Azure Fundamentals
 
-- 📫 How to reach me **vikrantmahajan266@gmail.com**
+**Tools & Platforms**
+- Git and GitHub
+- ServiceNow
+- Dynatrace
+- Nimsoft
+- UC4
+- Jupyter Notebook
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/vikrant-mahajan-b63a9520a/](https://www.linkedin.com/in/vikrant-mahajan-b63a9520a/)
+## 🏅 Certifications
 
-- ⚡ Fun fact **I enjoy converting messy Excel files into clean, insight-driven dashboards 🚀**
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+- Microsoft Certified: Azure Data Fundamentals (DP-900)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+
+## 🎓 Education
+
+**Master of Business Administration (MBA)**  
+Chandigarh University | Pursuing
+
+**Bachelor of Computer Applications (BCA)**  
+Guru Nanak Dev University (GNDU), Amritsar | 2024
+
+## 📊 Featured Projects
+
+- Hospital Emergency Room Dashboard
+- Amazon Sales Analysis using Power BI
+- IT Operations SLA Performance Analysis
+- Supply Chain Analytics Dashboard
+- Telecom Customer Churn Analysis
+- Credit Card Fraud Detection
+
+Explore my projects:
+[GitHub Repositories](https://github.com/vikrant266)
+
+## 🌱 Currently Learning
+
+- Advanced SQL and Data Analytics
+- Business Analysis and Requirements Gathering
+- Power BI and Data Modeling
+- Python for Data Analysis
+- Git and GitHub
+- Business Communication and Presentation Skills
+- Agile, Scrum and Jira
+
+## 🎯 Career Interests
+
+- Business Analyst
+- Data Analyst
+- Business Data Analyst
+- Business Intelligence Analyst
+- Data Engineering
+
+## 🤝 Connect With Me
+
+- **GitHub:** https://github.com/vikrant266
+- **LinkedIn:** https://www.linkedin.com/in/vikrant-mahajan-b63a9520a/
+- **Email:** vikrantmahajan266@gmail.com
+
+---
+
+<h3 align="center">
+⚡ "Learning Continuously | Analysing Thoughtfully | Creating Business Impact"
+</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
